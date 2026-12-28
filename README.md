@@ -1,7 +1,8 @@
 # Local-scale bias in global forest aboveground biomass products on Tribal lands
 
 Code for: Chu, D., et al. *Local-scale bias in global products of forest aboveground biomass related to
-structural diversity and stand density.* Remote Sensing of Environment (under review, RSE-D-26-03577).
+structural diversity and stand density.* Remote Sensing of Environment, 350, 115823 (2027).
+https://doi.org/10.1016/j.rse.2026.115823
 
 The analysis compares two global aboveground biomass (AGB) products, GEDI L4B v2.1 (1 km) and ESA CCI Biomass
 v6.0 (2020, 100 m), with a reference AGB built from USDA Forest Service Forest Inventory and Analysis (FIA)
